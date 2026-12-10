@@ -1,0 +1,46 @@
+{
+  "projects": [
+    {
+      "name": "Customer Insights Hub",
+      "owner": "Mona Patel",
+      "status": "On track",
+      "recentActivity": "Completed the first round of customer interviews and shared the findings.",
+      "priority": "High"
+    },
+    {
+      "name": "Mobile Checkout Refresh",
+      "owner": "Jordan Lee",
+      "status": "In progress",
+      "recentActivity": "Updated the payment flow prototype based on usability feedback.",
+      "priority": "High"
+    },
+    {
+      "name": "Team Knowledge Base",
+      "owner": "Alex Chen",
+      "status": "At risk",
+      "recentActivity": "Content migration is underway; two source collections still need review.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Quarterly Metrics Pipeline",
+      "owner": "Priya Singh",
+      "status": "In progress",
+      "recentActivity": "Added validation checks for the latest reporting dataset.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Accessibility Improvements",
+      "owner": "Sam Rivera",
+      "status": "On track",
+      "recentActivity": "Keyboard navigation updates are ready for a final review.",
+      "priority": "Low"
+    },
+    {
+      "name": "Partner Portal",
+      "owner": "Taylor Brooks",
+      "status": "Planning",
+      "recentActivity": "Collected launch requirements from the partner operations team.",
+      "priority": "Low"
+    }
+  ]
+}
